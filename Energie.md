@@ -1,26 +1,20 @@
 # Energie:
 
+Energie = práce. Ve fyzice se měří v Joulech (zkráceně J, čti džaul), na elektroměru se měří v KWh (kilowatthodiny). 1 KWh = 3 600 000 J. Práce odpovídající 1 J odpovídá práci, kterou vykonáme, když zdvihneme 1kg závaží do výšky 10 cm. Když vyneseme 100Kg závaží do výšky 3.6 km, vykonali jsme práci odpovídající 1 KWh. *Můžeme si tedy představit, že práce 1KWh odpovídá jedné pracovní směně pracovníka opravdového drsňáka.*
 
-Energie = práce. Ve fyzice se měří v Joulech 1 KWh = 3 600 000 J (Jouleů, čti džaulů)
+Výkon = kolik práce se udělá za vteřinu. Měří se ve Wattech (zkráceně W, čti vat). Jeden Watt znamená, že se každou vteřinu vykoná práce odpovídající jednomu Joule. Jeden kilowatt je 1000 Wattů, tedy odpovídá výkonu, při kterém se každou vteřinu vykoná práce odpovídající 1000 Joule. Výkony okolo 1000 W (zhruba) mají např. různé mixéry, vysavače atp. To znamená, že motor přístroje je tak silný, že by dokázal 100x za vteřinu vrhnout 1 Kg závaží do výšky jednoho metru.
 
-Energie 1 KWh odpovídá práci otroka, který celou hodinu zdvihá každou vteřinu 100 Kg činku do výšky 1 m (popř. za nás se stejným nadšením mixuje, mele, točí pračkou, řeže pilou, seká sekačkou, vozí nás z místa na místo popř. v paneláku do pater atp.). 
+Když budeme jedním kilowattem pracovat po dobu jedné hodiny, vykonáme práci odpovídající jedné kilowatthodině(viz předchozí odstavec), proto se KWh takto jmenuje. 
 
-Lidský otrok ovšem takový silák nebude, předpokládejme že pracovník je drsňák a ne superman, a zdvihne za vteřinu do metru jen 12 Kg. **Energie 1KWh odpovídá práci vykonané během osmihodinové pracovní směny tohoto pracovníka drsňáka.**
+## Co stojí kolik energie
 
-Energeticky skoro nejnáročnější je ohřev, popř. ochlazování. Pokud mají některé přístroje špatnou účinnost, energie nespotřebovaná k samotné funkci přístroje nemizí, ale vždy se vyzáří jako teplo. Tj. do žárovky cpu 100 Watů (
+Energeticky skoro nejnáročnější je ohřev, popř. ochlazování. Pokud mají některé přístroje špatnou účinnost, energie nespotřebovaná k samotné funkci přístroje nemizí, ale vždy se vyzáří jako teplo (tzv. Jouleovo teplo). Proto když máte 100 let starý horkovzdušný fukar nebo varnou konvici, není důvod ho měnit za nový, topit bude úplně stejně dobře. To už samozřejmě neplatí o pračkách, ledničkách, televizích atp.
 
-## Elektřina:
+Příklad: do obyčejné žárovky cpu 100 Watů (100 J/s), žárovka má účinnost cca 5%, tj. 5 Wattů se mění ve světlo, a zbylými 95ti Watty žárovka topí. (*Proto se také jmenuje **žár**ovka a nikoliv svítivka (narozdíl od angličtiny, kde je to light bulb, v překladu světelná koule). Mohli bychom tedy argumentovat, že zákaz žárovek je v ČR nesmysl, protože už z názvu je jasné, že nikdy nebyly určeny ke svícení, ale k topení, a topení jim jde velice dobře, topí s 95% účinností*)
 
-Naše spotřeba: 10 000 Kč / rok, cca 3 000 KWh (přesně 2908 KWh za 2018, ale leden jsme tu nebyli)
+Téměř nejhůře se ohřívá voda. Měrná tepelná kapacita vody je 4180 J/(kg.K), tj. na ohřátí 1 Kg (nebo litru, u vody to vychází zhruba stejně) vody o jeden stupeň potřebujeme 4180 Joule. S jednou KWh tedy přivedeme cca 10 L vody k varu.
 
-tj. **elektřina: cca 8 KWh/den**
-
-1 KWh stojí cca 2Kč.
-
-
-Ohřev vody: c = 4180 J/(kg.K) (ohřev 1 L vody o 1 stupeň)
-
-přibližné odhady energetické náročnosti různých běžných činností
+## přibližné odhady energetické náročnosti různých běžných činností
 
  - **var 1 L vody** (v el. konvici): 400 000 J = **0.1 KWh**
  - **jedno nádobí** (5L vody ohřev o + 40'C) = 800 000 J = **0.2 KWh**
@@ -29,9 +23,24 @@ přibližné odhady energetické náročnosti různých běžných činností
  - **hodina svícení žárovkou** 50W = **0.05 KWh**
  - **hodina počítače** 100W = **0.1 KWh**
  - **1 den lednička s mrazákem**: Třída A+++ cca 0.5 KWh, naše spíš tak **0.8 KWh** ([zdroj](https://www.elektrina.cz/spotreba-a-prikon-domacich-spotrebicu-lednice-televize-pc-pracka))
- - **1 vysávání** (5 min/1500 W): 5 * 60 * 1500 = 450 000 J = 
+ - **1 vysávání** (10 min/1500 W): 10 * 60 * 1500 = 900 000 J = 0.25 KWh
+
+## Elektřina:
+
+Naše spotřeba: 10 000 Kč / rok, cca 3 000 KWh (přesně 2908 KWh za 2018, ale leden jsme tu nebyli)
+
+tj. **elektřina: cca 8 KWh/den**
+
+1 KWh stojí cca 2Kč (tj. za jednu pracovní směnu elektrického otroka zaplatíme 2Kč).
+
+
+
+Klimatizace?
 
 ## Uhlí:
+
+
+
 
 
 

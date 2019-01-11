@@ -3,7 +3,11 @@
 
 Energie = práce. Ve fyzice se měří v Joulech 1 KWh = 3 600 000 J (Jouleů, čti džaulů)
 
-1 KWh odpovídá otrokovi, který celou hodinu zdvihá každou vteřinu 100 Kg činku do výšky 1 m (popř. za nás se stejným nadšením mixuje, mele, točí pračkou, řeže pilou, seká sekačkou, vozí nás z místa na místo popř. v paneláku do pater atp.). Energeticky skoro nejnáročnější ovšem je ohřev, popř. ochlazování. Pokud mají některé přístroje špatnou účinnost, energie nespotřebovaná k samotné funkci přístroje nemizí, ale vždy se vyzáří jako teplo. Tj. do žárovky cpu 100 Watů (
+Energie 1 KWh odpovídá práci otroka, který celou hodinu zdvihá každou vteřinu 100 Kg činku do výšky 1 m (popř. za nás se stejným nadšením mixuje, mele, točí pračkou, řeže pilou, seká sekačkou, vozí nás z místa na místo popř. v paneláku do pater atp.). 
+
+Lidský otrok ovšem takový silák nebude, předpokládejme že pracovník je drsňák a ne superman, a zdvihne za vteřinu do metru jen 12 Kg. **Energie 1KWh odpovídá práci vykonané během osmihodinové pracovní směny tohoto pracovníka drsňáka.**
+
+Energeticky skoro nejnáročnější je ohřev, popř. ochlazování. Pokud mají některé přístroje špatnou účinnost, energie nespotřebovaná k samotné funkci přístroje nemizí, ale vždy se vyzáří jako teplo. Tj. do žárovky cpu 100 Watů (
 
 ## Elektřina:
 

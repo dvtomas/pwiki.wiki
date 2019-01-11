@@ -1,8 +1,8 @@
 # Energie:
 
-Energie = práce. Ve fyzice se měří v Joulech (zkráceně J, čti džaul), na elektroměru se měří v KWh (kilowatthodiny). 1 KWh = 3 600 000 J. Práce odpovídající 1 J odpovídá práci, kterou vykonáme, když zdvihneme 1kg závaží do výšky 10 cm. Když vyneseme 100Kg závaží do výšky 3.6 km, vykonali jsme práci odpovídající 1 KWh. *Můžeme si tedy představit, že práce 1KWh odpovídá jedné pracovní směně pracovníka opravdového drsňáka.*
+Energie = práce. Ve fyzice se měří v Joulech (zkráceně J, čti džaul), na elektroměru se měří v KWh (kilowatthodiny). 1 KWh = 3 600 000 J. Práce odpovídající 1 J odpovídá práci, kterou vykonáme, když zdvihneme 1kg závaží do výšky 10 cm. 1000 J už znamená zdvižení 100 Kg závaží do 1 metru. Když vyneseme 100Kg závaží do výšky 3.6 km, vykonali jsme práci odpovídající 1 KWh. *Můžeme si tedy představit, že práce 1KWh odpovídá jedné pracovní směně pracovníka opravdového drsňáka.*
 
-Výkon = kolik práce se udělá za vteřinu. Měří se ve Wattech (zkráceně W, čti vat). Jeden Watt znamená, že se každou vteřinu vykoná práce odpovídající jednomu Joule. Jeden kilowatt je 1000 Wattů, tedy odpovídá výkonu, při kterém se každou vteřinu vykoná práce odpovídající 1000 Joule. Výkony okolo 1000 W (zhruba) mají např. různé mixéry, vysavače atp. To znamená, že motor přístroje je tak silný, že by dokázal 100x za vteřinu vrhnout 1 Kg závaží do výšky jednoho metru.
+Výkon = kolik práce se udělá za vteřinu. Měří se ve Wattech (zkráceně W, čti vat). Jeden Watt znamená, že se každou vteřinu vykoná práce odpovídající jednomu Joule. Jeden kilowatt je 1000 Wattů, tedy odpovídá výkonu, při kterém se každou vteřinu vykoná práce odpovídající 1000 Joule. Výkony okolo 1000 W (zhruba) mají např. různé mixéry, vysavače atp. To znamená, že motor přístroje pracuje s výkonem, který by dokázal 100x za vteřinu vrhnout 1 Kg závaží do výšky jednoho metru.
 
 Když budeme jedním kilowattem pracovat po dobu jedné hodiny, vykonáme práci odpovídající jedné kilowatthodině(viz předchozí odstavec), proto se KWh takto jmenuje. 
 

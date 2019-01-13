@@ -1,3 +1,7 @@
+[TOC]
+
+TODO http://shrinkthatfootprint.com/electric-car-emissions
+
 # Energie:
 
 Energie = práce. Ve fyzice se měří v Joulech (zkráceně J, čti džaul), na domovním elektroměru se měří v KWh (kilowatthodiny). 1 KWh = 3 600 000 J. Práce odpovídající 1 J odpovídá práci, kterou vykonáme, když zdvihneme 1kg závaží do výšky 10 cm. 1000 J už znamená zdvižení 100 Kg závaží do 1 metru. Když vyneseme 100Kg závaží do výšky 3.6 km, vykonali jsme práci odpovídající 1 KWh. *Můžeme si tedy představit, že práce 1KWh odpovídá jedné pracovní směně pracovníka opravdového drsňáka.*

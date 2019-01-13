@@ -1,4 +1,4 @@
-[TOC]
+[[TOC]]
 
 TODO http://shrinkthatfootprint.com/electric-car-emissions
 

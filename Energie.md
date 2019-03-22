@@ -43,6 +43,16 @@ Klimatizace?
 
 ## Uhlí:
 
+# CO2
+
+Letecká doprava:
+100 g / kilometroosoba http://www.carbonindependent.org/sources_aviation.html
+
+Uhlí: Cca 2-3 kg / 1 kg uhlí https://www.engineeringtoolbox.com/co2-emission-fuels-d_1085.html
+Dřevo: Cca 2 kg / 1 kg dřeva (které se pak ale spotřebují při růstu nového stromu)
+
+
+
 
 
 

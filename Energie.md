@@ -51,6 +51,15 @@ Letecká doprava:
 Uhlí: Cca 2-3 kg / 1 kg uhlí https://www.engineeringtoolbox.com/co2-emission-fuels-d_1085.html
 Dřevo: Cca 2 kg / 1 kg dřeva (které se pak ale spotřebují při růstu nového stromu)
 
+Webové stránky: https://dannyvankooten.com/website-carbon-emissions/
+
+Z nich vyjímám (v originále ozdrojované): 
+
+ - Driving my Toyota Yaris for 18.670 kilometers. (158 g CO2 per km)
+ - 5 flights from Amsterdam to New York. (679 kg CO2 per flight)
+ - Eating 118 kg of beef (25 kg CO2 per kg of beef)
+
+
 
 
 
